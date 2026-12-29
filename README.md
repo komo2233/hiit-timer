@@ -1,4 +1,4 @@
-# HIIT TIMMER
+# HIIT TIMER
 
 一个免安装、离线可打开的 HIIT 间歇训练计时器。训练页面和两种倒计时音效都内嵌在 `index.html` 中。
 
